@@ -1,0 +1,350 @@
+[
+    {
+        "id": "bdcc869e-8f37-4da0-9155-fe08bad3f2cf",
+        "table_id": 1,
+        "employee": "admin",
+        "timestamp": "2025-10-22T14:49:11.979081",
+        "items": {
+            "Bánh Tiramisu": {
+                "price": 50000,
+                "quantity": 1
+            }
+        },
+        "total": 50000
+    },
+    {
+        "id": "815ee82c-48ea-4f55-9ee3-a7659646ccbd",
+        "table_id": 2,
+        "employee": "admin",
+        "timestamp": "2025-10-22T14:50:07.955631",
+        "items": {
+            "Bánh Tiramisu": {
+                "price": 50000,
+                "quantity": 12
+            }
+        },
+        "total": 600000
+    },
+    {
+        "id": "8b9e7f74-b85d-4f06-9740-81a95864e6b7",
+        "table_id": 1,
+        "employee": "admin",
+        "timestamp": "2025-10-22T21:11:14.792001",
+        "items": {
+            "Bánh Tiramisu": {
+                "price": 50000,
+                "quantity": 6
+            }
+        },
+        "total": 300000
+    },
+    {
+        "id": "8103a6e4-cbc8-4bb0-bd16-798b7ad02e0b",
+        "table_id": 1,
+        "employee": "admin",
+        "timestamp": "2025-10-22T21:15:33.707160",
+        "items": {
+            "Bánh Tiramisu": {
+                "price": 50000,
+                "quantity": 1
+            }
+        },
+        "total": 50000
+    },
+    {
+        "id": "e8d87677-4c7c-4cd4-b685-e72604da0060",
+        "table_id": 1,
+        "employee": "admin",
+        "timestamp": "2025-10-22T21:19:24.859509",
+        "items": {
+            "Bánh Tiramisu": {
+                "price": 50000,
+                "quantity": 1
+            }
+        },
+        "total": 50000
+    },
+    {
+        "id": "b2e82eb0-a7a2-460c-b93f-dfb68562027a",
+        "table_id": 1,
+        "employee": "nhanvienA",
+        "timestamp": "2025-10-22T21:25:51.003224",
+        "items": {
+            "Bánh Tiramisu": {
+                "price": 50000,
+                "quantity": 1
+            }
+        },
+        "total": 50000
+    },
+    {
+        "id": "904ba83d-6e41-43c6-a60c-6b262f134335",
+        "table_id": 2,
+        "employee": "nhanvienA",
+        "timestamp": "2025-10-22T21:44:18.847341",
+        "items": {
+            "Bánh Tiramisu": {
+                "price": 50000,
+                "quantity": 1
+            }
+        },
+        "total": 50000
+    },
+    {
+        "id": "b57002d1-1c4b-4864-8274-24d48c95f988",
+        "table_id": 1,
+        "employee": "nhanvienA",
+        "timestamp": "2025-10-22T21:44:26.684316",
+        "items": {
+            "Trà sữa Truyền thống": {
+                "price": 40000,
+                "quantity": 1
+            }
+        },
+        "total": 40000
+    },
+    {
+        "id": "291a62ca-76a2-431f-8efe-cc7e9e423914",
+        "table_id": 1,
+        "employee": "admin",
+        "timestamp": "2025-10-23T16:32:14.925694",
+        "items": {
+            "Bánh Tiramisu": {
+                "price": 50000,
+                "quantity": 1
+            }
+        },
+        "total": 50000
+    },
+    {
+        "id": "732a86e3-9438-40d2-aee0-dd31f69dd41c",
+        "table_id": 1,
+        "employee": "admin",
+        "timestamp": "2025-10-24T11:13:35.190221",
+        "items": {
+            "Bánh Tiramisu": {
+                "id": "b-001",
+                "price": 50000,
+                "quantity": 1
+            }
+        },
+        "total": 50000
+    },
+    {
+        "id": "b5697ffd-8b1b-4c9f-8d7e-828a314921d8",
+        "table_id": "takeaway",
+        "employee": "admin",
+        "timestamp": "2025-10-24T11:13:50.316887",
+        "items": {
+            "Cà phê Sữa": {
+                "id": "cf-002",
+                "price": 30000,
+                "quantity": 1
+            },
+            "Bạc Xỉu": {
+                "id": "cf-003",
+                "price": 35000,
+                "quantity": 1
+            },
+            "Cà phê muối": {
+                "id": "07e2d304-45e6-46da-b0f6-288551a663f5",
+                "price": 40000.0,
+                "quantity": 1
+            },
+            "Cà phê Đen": {
+                "id": "cf-001",
+                "price": 25000,
+                "quantity": 1
+            },
+            "Trà sữa Trân châu Đường đen": {
+                "id": "ts-002",
+                "price": 45000,
+                "quantity": 1
+            },
+            "Trà sữa Truyền thống": {
+                "id": "ts-001",
+                "price": 40000,
+                "quantity": 1
+            }
+        },
+        "total": 215000.0
+    },
+    {
+        "id": "9f7ad684-8d1e-45f0-905d-544bb92fc50a",
+        "table_id": "takeaway2",
+        "employee": "admin",
+        "timestamp": "2025-10-25T00:17:09.690548",
+        "items": {
+            "Cà phê muối": {
+                "price": 40000,
+                "quantity": 1
+            }
+        },
+        "total": 40000
+    },
+    {
+        "id": "486791fb-b3a6-46bc-843f-092cc5bc4cd7",
+        "table_id": "takeaway1",
+        "employee": "admin",
+        "timestamp": "2025-10-25T00:25:41.944906",
+        "items": {
+            "Bánh Croissant Bơ": {
+                "id": "b-002",
+                "price": 25000.0,
+                "quantity": 1
+            }
+        },
+        "total": 25000.0
+    },
+    {
+        "id": "377a0b7f-84b7-4aa4-b75e-3873998126db",
+        "table_id": 1,
+        "employee": "admin",
+        "timestamp": "2025-10-25T00:38:24.641917",
+        "items": {
+            "Nước ép Dứa": {
+                "id": "ne-002",
+                "price": 35000,
+                "quantity": 1
+            }
+        },
+        "total": 35000
+    },
+    {
+        "id": "07adf777-55ff-4652-8f31-9af5d7758c7e",
+        "table_id": "takeaway1",
+        "employee": "admin",
+        "timestamp": "2025-10-25T00:41:06.597075",
+        "items": {
+            "Cà phê Sữa": {
+                "price": 30000,
+                "quantity": 30
+            }
+        },
+        "total": 900000
+    },
+    {
+        "id": "7a5916ab-0dd3-4dea-8e4b-0eba19507d18",
+        "table_id": 1,
+        "employee": "admin",
+        "timestamp": "2025-10-25T01:14:55.228000",
+        "items": {
+            "Bánh Croissant Bơ": {
+                "id": "b-002",
+                "price": 25000.0,
+                "quantity": 1
+            }
+        },
+        "total": 25000.0
+    },
+    {
+        "id": "9e37695f-f37d-492c-8923-afd0dd6fd2ac",
+        "table_id": 9,
+        "employee": "admin",
+        "timestamp": "2025-10-25T01:19:40.230387",
+        "items": {
+            "Bánh Croissant Bơ": {
+                "id": "b-002",
+                "price": 25000.0,
+                "quantity": 2
+            }
+        },
+        "total": 50000.0
+    },
+    {
+        "id": "5d7557e9-94fb-4491-a231-5ba42418158d",
+        "table_id": 12,
+        "employee": "admin",
+        "timestamp": "2025-10-25T01:30:36.919424",
+        "items": {
+            "Cà phê muối": {
+                "id": "07e2d304-45e6-46da-b0f6-288551a663f5",
+                "price": 40000.0,
+                "quantity": 1
+            }
+        },
+        "total": 40000.0
+    },
+    {
+        "id": "e42e7572-6986-4b3e-8166-1b412277dc1f",
+        "table_id": 7,
+        "employee": "Nguyễn Văn Quản Trị Viên",
+        "timestamp": "2025-10-25T01:48:01.145653",
+        "items": {
+            "Bánh Croissant Bơ": {
+                "id": "b-002",
+                "price": 25000.0,
+                "quantity": 2
+            }
+        },
+        "total": 50000.0
+    },
+    {
+        "id": "2244f267-49f6-45de-8459-301bcb2c2177",
+        "table_id": "takeaway1",
+        "employee": "Nguyễn Văn Quản Trị Viên",
+        "timestamp": "2025-10-25T06:04:55.149131",
+        "items": {
+            "Bánh Tiramisu": {
+                "id": "b-001",
+                "price": 50000,
+                "quantity": 1
+            }
+        },
+        "total": 50000
+    },
+    {
+        "id": "3dfcf86d-0838-4763-908e-f38f617d5d5e",
+        "table_id": 7,
+        "employee": "Trần Văn B",
+        "timestamp": "2025-10-25T06:06:16.736146",
+        "items": {
+            "Trà sữa Trân châu Đường đen": {
+                "id": "ts-002",
+                "price": 45000,
+                "quantity": 60
+            }
+        },
+        "total": 2700000
+    },
+    {
+        "id": "096459b2-2296-41ee-a9fe-f99be0357373",
+        "table_id": "takeaway1",
+        "employee": "Trần Văn B",
+        "timestamp": "2025-10-25T08:08:39.060519",
+        "items": {
+            "Xúc xích chiên": {
+                "price": 40000,
+                "quantity": 4
+            }
+        },
+        "total": 160000
+    },
+    {
+        "id": "d746873e-d004-420b-b545-8720425a9d26",
+        "table_id": 2,
+        "employee": "Trần Văn B",
+        "timestamp": "2025-10-25T09:08:46.265917",
+        "items": {
+            "Bánh Croissant Bơ": {
+                "id": "b-002",
+                "price": 25000.0,
+                "quantity": 20
+            }
+        },
+        "total": 500000.0
+    },
+    {
+        "id": "bf7ce700-3e46-44db-b1aa-4aca7db59665",
+        "table_id": "takeaway1",
+        "employee": "Trần Văn B",
+        "timestamp": "2025-10-25T09:10:36.655835",
+        "items": {
+            "Cà phê muối": {
+                "price": 40000,
+                "quantity": 1
+            }
+        },
+        "total": 40000
+    }
+]
